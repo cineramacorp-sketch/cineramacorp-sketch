@@ -1,3 +1,5 @@
+![Cinerama: O Cisma da Carne](Capa.png)
+
 # Cinerama: O Cisma da Carne
 
 **Numa metrópole vertical onde nascer já é uma dívida, o corpo é a garantia.**
