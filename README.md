@@ -22,6 +22,8 @@ Arena online em terceira pessoa, com combate no estilo soulslike.
 | **Sem-Face** | Trocam a carne por ferro para não serem cobrados |
 | **Escribas de Orin** | Guardam a memória da cidade no subsolo |
 
-## Situação
+## Testar o jogo
 
-Alfa em desenvolvimento, para Windows, feita em Godot. Por enquanto, só os convidados testam.
+Alfa em desenvolvimento, para Windows, feita em Godot.
+
+As próximas alfas e betas vão aparecer em **[Downloads](https://github.com/cineramacorp-sketch/cineramacorp-sketch/releases)**. Ainda não há nenhuma publicada.
